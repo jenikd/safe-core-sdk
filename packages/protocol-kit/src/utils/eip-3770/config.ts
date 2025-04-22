@@ -246,6 +246,7 @@ export const networks: NetworkShortName[] = [
   { chainId: 13371n, shortName: 'imx' },
   { chainId: 13473n, shortName: 'imx-testnet' },
   { chainId: 13746n, shortName: 'g7t' },
+  { chainId: 14601n, shortName: 'sont' },
   { chainId: 14800n, shortName: 'vana-moksha' },
   { chainId: 17000n, shortName: 'holesky' },
   { chainId: 17069n, shortName: 'garnet' },

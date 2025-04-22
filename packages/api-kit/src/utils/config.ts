@@ -11,6 +11,7 @@ export const TRANSACTION_SERVICE_URLS: Record<string, string> = {
   '1101': 'https://safe-transaction-zkevm.safe.global/api',
   '5000': 'https://safe-transaction-mantle.safe.global/api',
   '8453': 'https://safe-transaction-base.safe.global/api',
+  '14601': 'https://tx-service.devnet.soniclabs.com/api',
   '42161': 'https://safe-transaction-arbitrum.safe.global/api',
   '42220': 'https://safe-transaction-celo.safe.global/api',
   '43114': 'https://safe-transaction-avalanche.safe.global/api',
