@@ -36,9 +36,9 @@
     "access": "public"
   },
   "dependencies": {
-    "@safe-global/api-kit": "^2.5.11",
-    "@safe-global/protocol-kit": "^5.2.4",
-    "@safe-global/relay-kit": "^3.4.5",
+    "@safe-global/api-kit": "./packages/api-kit",
+    "@safe-global/protocol-kit": "./packages/protocol-kit",
+    "@safe-global/relay-kit": "./packages/relay-kit",
     "@safe-global/types-kit": "^1.0.4",
     "viem": "^2.21.8"
   }
